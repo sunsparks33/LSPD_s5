@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const imageUrl = data.crimeImageUrl || data.victimImageUrl || '';
 
         const embedPayload = {
-            content: "<@&1346825556712493158> **New Crime Report Submitted** 🚨",
+            content: "<@&1447322322745692160> **New Crime Report Submitted** 🚨",
             embeds: [
                 {
                     title: "**Crime Report Information** 🚔",
